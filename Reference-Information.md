@@ -1,6 +1,8 @@
 Below are a list of some external resources that may be incorporated into the model specifications.
 
-[CURIEs](https://github.com/monarch-initiative/dipper/blob/afd2d11bd6356f37333c5514c8d38071e02f1e58/dipper/curie_map.yaml) Compact URIs for industry related resources defined by the monarch intiative
+1. GA4GH paper on [Mapping to a Reference Genome Structure](http://arxiv.org/pdf/1404.5010v1.pdf)
+2. [Workflow for ACMG Guidelines](https://ncbiconfluence.ncbi.nlm.nih.gov/download/attachments/9341912/ACMGDecisionTree5.pptx?version=1&modificationDate=1422564657240&api=v2) by Tam Sneddon and Curation WG 
+3. [CURIEs](https://github.com/monarch-initiative/dipper/blob/afd2d11bd6356f37333c5514c8d38071e02f1e58/dipper/curie_map.yaml) Compact URIs for industry related resources defined by the monarch intiative
 
 > Subset of CURIEs that potentially pertain to the current modeling work:
 > * 'HP': 'http://purl.obolibrary.org/obo/HP_'_'
@@ -21,5 +23,4 @@ Below are a list of some external resources that may be incorporated into the mo
 > * 'RefSeq' : 'http://www.ncbi.nlm.nih.gov/refseq/?term='
 > * 'UniProtKB' : 'http://identifiers.org/UniProt:'
 > * 'SwissProt' : 'http://identifiers.org/SwissProt:'
-
 
